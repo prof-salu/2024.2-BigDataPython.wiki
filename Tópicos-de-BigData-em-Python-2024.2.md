@@ -6,3 +6,5 @@ Abaixo segue os links de acesso ao [Google Colab](https://colab.research.google.
 3. [Pandas I](https://colab.research.google.com/drive/1yVjc_3gm2EBd_0oDPOibuSTTL20duImd?usp=sharing)
 4. [Pandas II](https://colab.research.google.com/drive/1g1uNXAKDheRaYZ2y8QICgff-Df8jF1cc?usp=sharing)
 4. [Pandas III](https://colab.research.google.com/drive/18D7nmnzHDcCV5Rg2FLYeF6Rd0rzTOyyF?usp=sharing)
+5. [MapReduce] (https://colab.research.google.com/drive/1-C5eRhiSOqHYN6rHrcqAjN4imN5S-y8U?usp=sharing)
+5. [Hadoop](https://colab.research.google.com/drive/1VSZr5NtQjTKRdfxWygzL0-dVbYFCcW-l?usp=sharing)
