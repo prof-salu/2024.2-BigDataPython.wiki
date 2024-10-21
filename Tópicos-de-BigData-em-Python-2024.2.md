@@ -8,3 +8,4 @@ Abaixo segue os links de acesso ao [Google Colab](https://colab.research.google.
 5. [Pandas III](https://colab.research.google.com/drive/18D7nmnzHDcCV5Rg2FLYeF6Rd0rzTOyyF?usp=sharing)
 6. [MapReduce](https://colab.research.google.com/drive/1-C5eRhiSOqHYN6rHrcqAjN4imN5S-y8U?usp=sharing)
 7. [Hadoop](https://colab.research.google.com/drive/1VSZr5NtQjTKRdfxWygzL0-dVbYFCcW-l?usp=sharing)
+8. [Spark 01](https://colab.research.google.com/drive/10kLSYXZYGrQTLVXWtK8WOQbtuOouXrVh?usp=sharing)
